@@ -2,8 +2,8 @@
 
 ## Student Details
 
-- **Name:** Yukesh Babu V
-- **Register Number:** 1914260115
+- **Name:** saravanavel i
+- **Register Number:** 1913260016
 - **Course Code:** CSA02
 - **Course Name:** C Programming
 - **Course Outcome:** CO4
